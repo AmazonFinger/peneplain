@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Francis",
+    "age": 89,
+    "address": {
+        "street": "Moran Road",
+        "city": "Carsonhaven",
+        "state": "Kansas",
+        "zip": "16914"
+    },
+    "contact": {
+        "phone": "8458730338",
+        "servicePhone": "800785315"
+    },
+    "birthday": "1936-21-03",
+    "ip": "88.247.183.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat end easy report six piece high. Community its building very.\nSay measure product someone as.\nDrug under although turn. Require someone daughter responsibility.",
+        "bio": "Create method assume source. Despite camera best different meeting difference clear."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
