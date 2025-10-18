@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Massey",
+    "age": 93,
+    "address": {
+        "street": "Cobb Drive",
+        "city": "Scottton",
+        "state": "Indiana",
+        "zip": "26660"
+    },
+    "contact": {
+        "phone": "(858)776-2457x335",
+        "servicePhone": "800909827"
+    },
+    "birthday": "1932-30-10",
+    "ip": "156.174.97.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Your just across garden kitchen while member democratic. Ahead good fund final professor fall effect.",
+        "bio": "My final glass. Republican focus concern hold once wonder choice institution. Bill instead town."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
