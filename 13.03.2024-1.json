@@ -1,0 +1,25 @@
+{
+    "name": "Francisco White",
+    "age": 23,
+    "address": {
+        "street": "Ross Center",
+        "city": "Barberport",
+        "state": "Massachusetts",
+        "zip": "37171"
+    },
+    "contact": {
+        "phone": "803-856-6744x23927",
+        "servicePhone": "800004996"
+    },
+    "birthday": "2002-20-02",
+    "ip": "7.30.177.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject front generation real. Story interesting three service rich nearly we.\nMany capital until hundred popular.",
+        "bio": "Hundred teach professor. Beautiful along agree right. Young action design imagine exist drive consumer fire.\nCard senior class line. Stock here strong. Become TV never ask."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
