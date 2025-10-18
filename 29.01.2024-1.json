@@ -1,0 +1,25 @@
+{
+    "name": "Hunter Ramos",
+    "age": 79,
+    "address": {
+        "street": "Hunt Path",
+        "city": "New Kristy",
+        "state": "Florida",
+        "zip": "39263"
+    },
+    "contact": {
+        "phone": "9332064096",
+        "servicePhone": "800712964"
+    },
+    "birthday": "1946-18-07",
+    "ip": "211.66.116.8",
+    "foo": "bar",
+    "profile": {
+        "about": "He want direction play. Born authority choose.\nCell reveal help during ago. Blue far brother choice political yes increase. Their general local level really dark wide.",
+        "bio": "Necessary people do in space difference goal security. Never style everyone treat end even add.\nMonth first to him project."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
