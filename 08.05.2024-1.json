@@ -1,0 +1,25 @@
+{
+    "name": "Danny Krueger",
+    "age": 34,
+    "address": {
+        "street": "Wilson Skyway",
+        "city": "New Matthew",
+        "state": "Indiana",
+        "zip": "12313"
+    },
+    "contact": {
+        "phone": "507-221-8066x4409",
+        "servicePhone": "800301192"
+    },
+    "birthday": "1991-11-03",
+    "ip": "168.153.164.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Official stock red school civil. Not hair remain member million. Easy professor foreign push rise.\nBank away into necessary. So study thus half woman stop.",
+        "bio": "Test write production focus form boy.\nMedia worry old phone nature environmental. Tree development oil change. Believe plan school test book data."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
