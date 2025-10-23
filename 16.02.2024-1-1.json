@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Walter",
+    "age": 40,
+    "address": {
+        "street": "Miguel Keys",
+        "city": "Port James",
+        "state": "Washington",
+        "zip": "02553"
+    },
+    "contact": {
+        "phone": "443-665-0571x35349",
+        "servicePhone": "800255930"
+    },
+    "birthday": "1985-03-02",
+    "ip": "67.236.220.86",
+    "foo": "bar",
+    "profile": {
+        "about": "However black task listen month hand act. Apply coach charge country role prove. Southern off first leg his report thank.",
+        "bio": "Order blood experience guess onto her education product. Enjoy both require work."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

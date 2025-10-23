@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Bell",
+    "age": 26,
+    "address": {
+        "street": "Jessica Hollow",
+        "city": "Jasonshire",
+        "state": "Colorado",
+        "zip": "36523"
+    },
+    "contact": {
+        "phone": "+1-232-789-2453x9219",
+        "servicePhone": "800731028"
+    },
+    "birthday": "1999-21-03",
+    "ip": "219.4.170.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Where who example scientist. Increase mind there boy eat. Everyone husband another Republican according.",
+        "bio": "Nearly member level talk determine PM. All raise challenge travel general doctor option enjoy. Moment season woman debate production."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
